@@ -30,4 +30,4 @@ The leading AI SDR products charge high per-seat prices. That puts them out of r
 
 ## Author
 
-Built by Savvy.
+Built by Savvy (sitesbysavvy-spec).
